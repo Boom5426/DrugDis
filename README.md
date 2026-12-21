@@ -313,3 +313,10 @@ Please cite the [manuscript](manuscript/DrugDis_manuscript.pdf) ([Supplementary 
 **License.** Code: [MIT License](LICENSE). Data on Hugging Face: CC BY 4.0, except the pretrained-model embeddings, which keep the terms of the models that produced them; the upstream response and omics resources keep their own terms. The [dataset card](https://huggingface.co/datasets/Boom5426/DrugDis) lists each. The example data in `examples/data/` derive from DROMA and are released under CC BY 4.0. Questions and bug reports: [open an issue](https://github.com/Boom5426/DrugDis/issues).
 
 <p align="center"><sub><a href="#top">Back to top ↑</a></sub></p>
+
+
+---
+
+## MITNC-1.0 Scope
+
+Original material in this repository authored by Bo Li (GitHub: `Boom5426`) and owned by him is licensed under [MITNC-1.0](LICENSE-MITNC). This grant is limited to material for which Bo Li holds the relevant copyright and authority to license it. It does not relicense upstream or third-party code, papers, datasets, figures, images, community contributions, or coauthor-owned material. Existing license files, notices, and third-party terms remain applicable to their respective materials; previously granted licenses are not revoked. See the linked license file for the repository-specific scope.
