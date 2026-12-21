@@ -315,3 +315,10 @@ bash scripts/reproduce_tables.sh
 **许可证。** 代码：[MIT License](LICENSE)。Hugging Face 上的数据：CC BY 4.0，但预训练模型生成的 embedding 沿用各自模型的条款；上游药物反应与组学资源也保留其各自的条款。详见[数据卡](https://huggingface.co/datasets/Boom5426/DrugDis)。`examples/data/` 中的示例数据来自 DROMA，以 CC BY 4.0 发布。问题与 bug 反馈请[提交 issue](https://github.com/Boom5426/DrugDis/issues)。
 
 <p align="center"><sub><a href="#top">返回顶部 ↑</a></sub></p>
+
+
+---
+
+## 补充的 MITNC-1.0 许可
+
+[LICENSE-MITNC](LICENSE-MITNC) 仅对 Bo Li（GitHub: `Boom5426`）创作并拥有版权、且未受既有许可或授权约束的原创材料提供补充许可。它不重新授权上游或第三方内容、共同作者或社区贡献、论文、数据集、图表和图片。原有 LICENSE、NOTICE 及此前已授予的许可继续有效；本声明不撤销既有授权。
